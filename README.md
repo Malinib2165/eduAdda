@@ -1,5 +1,7 @@
 # EduAdda – AI-Powered Education & Career Intelligence Platform
 
+AI-Powered platform transforming student education, career planning, and placement preparation.
+
 Full-stack platform built with **FastAPI**, **SQLAlchemy (SQLite)**, **Scikit-learn**, and **React (Vite + Tailwind CSS + Recharts)** supporting **Student**, **Institution**, and **Admin** roles.
 
 ## Quick Start
